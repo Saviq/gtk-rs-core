@@ -47,7 +47,6 @@ freetype = []
 script = []
 xcb = []
 use_glib = ["glib"]
-win32-surface = ["winapi"]
 
 [dependencies]
 libc = "0.2"
@@ -62,9 +61,6 @@ version = "0.18"
 optional = true
 version = "2.16"
 features = ["xlib"]
-
-[target.'cfg(windows)'.dependencies]
-winapi = { version = "0.3.2", features = ["windef"], optional = true }
 
 [build-dependencies]
 system-deps = "6"
